@@ -93,7 +93,7 @@ RSSbuddy 以 `trusted-worker` 方式运行，权限范围在 `orca-plugin.json` 
 ```bash
 npm ci --prefix build     # 构建依赖（esbuild、sharp）
 npm run typecheck         # TypeScript 类型检查
-npm test                  # 构建 + 50 项 Node 单元测试
+npm test                  # 构建 + 52 项 Node 单元测试
 npm run preview           # 用隔离的示例数据预览面板
 npm run package           # 校验并打包到 ../rssbuddy-release
 orca plugin validate . --json
