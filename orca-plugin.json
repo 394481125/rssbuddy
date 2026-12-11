@@ -1,0 +1,55 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "news-feeds",
+  "name": "RSSbuddy",
+  "version": "0.3.0",
+  "description": "在 Orca 阅读科研论文和 RSS、Atom 文章。中文标题优先，展开可查看原文标题、摘要和原文链接。",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.253"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "worker/main.mjs",
+  "contributes": {
+    "panels": [
+      {
+        "id": "feeds",
+        "title": "RSSbuddy",
+        "icon": "book",
+        "entry": "panel/index.html",
+        "ui": "html"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "kind": "storage:own"
+    },
+    {
+      "kind": "secrets:own"
+    },
+    {
+      "kind": "workspace:read"
+    },
+    {
+      "kind": "agent:launch"
+    }
+  ],
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.png",
+    "alt": "RSSbuddy logo and the Orca reading list in dark mode"
+  },
+  "screenshots": [
+    {
+      "path": "assets/screenshot-reading.png",
+      "alt": "RSSbuddy feed list and expanded article"
+    },
+    {
+      "path": "assets/screenshot-agent.png",
+      "alt": "RSSbuddy question form with a sample Orca workspace"
+    }
+  ]
+}

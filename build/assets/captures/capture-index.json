@@ -1,0 +1,20 @@
+{
+  "capturedWith": "Orca embedded Chromium, local RSSbuddy preview",
+  "fixtures": "build/scripts/demo-data.mjs",
+  "note": "Sample data and bridge mocks; no user library or agent conversation appears.",
+  "sheets": [
+    {
+      "file": "assets/screenshot-reading.png",
+      "captures": [
+        "feeds-dark-320.png",
+        "expanded-rss-light-320.png"
+      ]
+    },
+    {
+      "file": "assets/screenshot-agent.png",
+      "captures": [
+        "ask-inline-light-440.png"
+      ]
+    }
+  ]
+}
